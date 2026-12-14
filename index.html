@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E📷%3C/text%3E%3C/svg%3E"><title>Liubov — Photographer in London</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#c4bbb0;--pg:#fff;--hero:#dcdcd9;--tx:#3a3633;--mu:#6b645e;--ac:#b8502f;--ln:#e7ddd4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:300 15px/1.7 Jost,"Helvetica Neue",Arial,sans-serif}
+.pg{max-width:1100px;margin:0 auto;background:var(--pg)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:grid;grid-template-columns:1fr 1fr auto 1fr 1fr;align-items:center;gap:8px;padding:18px 40px;background:var(--hero);text-transform:uppercase;font-size:13px;letter-spacing:.06em}
+nav a{color:var(--tx);text-decoration:none}nav .lg{color:var(--ac);font-size:22px;letter-spacing:0;padding:0 12px}nav a:last-child{text-align:right}
+.hero{position:relative;background:var(--hero);min-height:560px;overflow:hidden}
+.hero img{position:absolute;right:0;top:0;height:100%;width:58%;object-fit:cover;object-position:50% 18%;-webkit-mask-image:linear-gradient(to right,transparent,#000 45%);mask-image:linear-gradient(to right,transparent,#000 45%)}
+.hero>div{position:relative;min-height:560px;display:flex;flex-direction:column;justify-content:center;padding:60px 40px;max-width:50%}
+h1{margin:0;font-weight:300;font-size:clamp(46px,9vw,92px);line-height:1;letter-spacing:.04em;color:var(--ac)}
+.hero p{margin:14px 0 28px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu)}
+.btn{display:inline-block;border:1px solid var(--ac);border-radius:4px;padding:9px 26px;color:var(--tx);text-decoration:none;text-transform:uppercase;font-size:13px;letter-spacing:.06em;background:none;font-family:inherit;cursor:pointer}
+.btn:hover{background:var(--ac);color:#fff}a:focus-visible,button:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:50px;padding:90px 40px;align-items:center}
+.ph img{width:100%;max-width:420px;height:480px;object-fit:cover;object-position:50% 25%;border-radius:6px;display:block;margin:0 auto}
+h2{font-weight:400;font-size:30px;margin:0 0 20px;display:flex;align-items:center;gap:20px}h2:after{content:"";flex:1;height:1px;background:var(--ac)}
+.ab p{margin:0 0 14px;text-transform:uppercase;font-size:12.5px;letter-spacing:.03em;color:var(--mu);max-width:62ch}
+.pf{padding:30px 40px 90px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 20px;margin-top:30px}
+.card{display:flex;flex-direction:column}
+.cover{position:relative;display:block;padding:0;aspect-ratio:1;border:1px solid var(--ln);border-radius:8px;background:var(--pg);cursor:pointer;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.lab{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);padding:10px 6px;background:rgba(40,34,30,.55);color:#fff;text-transform:uppercase;letter-spacing:.07em;font-size:13px;text-align:center;transition:background .2s}
+.cover:hover .lab{background:rgba(184,80,47,.8)}
+.info{border:1px solid var(--ln);border-radius:6px;margin-top:10px;padding:6px 12px 12px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;flex:1}
+.r{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--ln)}.r b{font-weight:400;text-align:right}
+.r.pr{color:var(--ac);font-size:15px;border:0}.msg{margin:10px 0 12px}.info .btn{padding:6px 16px;font-size:12px}
+.mo{position:fixed;inset:0;z-index:20;background:rgba(20,16,14,.82);display:none;overflow:auto;padding:calc(20px + env(safe-area-inset-top,0px)) 20px 20px}
+.mo.on{display:block}.mi{max-width:980px;margin:0 auto;background:var(--pg);border-radius:8px;padding:20px}
+.mh{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.mh h3{margin:0;font-weight:400;font-size:22px;color:var(--ac)}
+.mg{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}.mg img{width:100%;height:auto;border-radius:4px;display:block}
+footer{background:var(--hero);padding:40px;display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;text-transform:uppercase;font-size:12.5px;letter-spacing:.05em}
+footer a{color:var(--tx);text-decoration:none;display:block}footer .lg{color:var(--ac);font-size:26px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){nav{padding:14px 16px;font-size:11px;grid-template-columns:auto auto auto auto auto}nav .lg{font-size:18px}.hero,.hero>div{min-height:540px}.hero>div{max-width:100%;padding:0 20px 36px;justify-content:flex-end}.hero img{width:100%;height:100%;inset:0;object-position:50% 12%;-webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent 98%);mask-image:linear-gradient(to bottom,#000 55%,transparent 98%)}h1{font-size:68px}.ab{grid-template-columns:1fr;padding:60px 20px}.pf{padding:20px 20px 60px}.mg{grid-template-columns:1fr}footer{padding:30px 20px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}}
+h1,h2,h3,.lg,.lab,.r.pr b{font-family:"Cormorant Garamond",Georgia,serif}h1{font-size:clamp(56px,11vw,112px);letter-spacing:.01em}h2{font-size:36px}.lab{font-size:17px;font-weight:500;letter-spacing:.06em}.r.pr{font-size:19px}.mh h3{font-size:26px}nav .lg{font-size:26px}</style></head><body><div class="pg">
+<nav><a href="#about">About me</a><a href="#portfolio">Portfolio</a><a class="lg" href="#top">Li</a><a href="#portfolio">Prices</a><a href="#contacts">Contacts</a></nav>
+<header class="hero" id="top"><img id="me" alt="Liubov with her camera"><div><h1>Liubov</h1><div><p>Your photographer in London</p><a class="btn" href="#contacts">Contact</a></div></div></header>
+<section class="ab" id="about"><div class="ph"><img id="p1" alt="Liubov, photographer"></div><div><h2>About me</h2>
+<p>Hi, nice to meet you! I’m Liubov — a Ukrainian photographer working in London. While I have deep experience in individual sessions, my portfolio covers a wide range of stories, including sports, family, concerts, and business. I create vivid, true-to-life photos that capture real moments and help you keep them close.</p>
+<p>My golden rule is simple: you need to feel comfortable and like how you look first. That’s when the magic happens on camera.</p>
+<p>My tip before a session: choose a spot and look you love, send over references that feel right to you, and let yourself be natural throughout the process.</p></div></section>
+<section class="pf" id="portfolio"><h2>Portfolio &amp; prices</h2><div class="grid" id="grid"></div></section>
+<footer id="contacts"><div><span class="lg">Li</span><a href="mailto:photo.li.romanivna@gmail.com">photo.li.romanivna@gmail.com</a></div><div><a href="https://instagram.com/li.romanivna_ph">Instagram @li.romanivna_ph</a><a href="https://liromanivna.gallera.io/">liromanivna.gallera.io</a></div><div><a class="btn" href="https://instagram.com/li.romanivna_ph">Book a session</a></div></footer></div>
+<div class="mo" id="mo" role="dialog" aria-modal="true"><div class="mi"><div class="mh"><h3 id="mt"></h3><button class="btn" id="mx">Close</button></div><div class="mg" id="mg"></div></div></div>
+<script>
+const D={"t": [["images/individual-1.jpg", "images/individual-2.jpg", "images/individual-3.jpg", "images/individual-4.jpg"], ["images/family-1.jpg", "images/family-2.jpg", "images/family-3.jpg", "images/family-4.jpg"], ["images/fashion-1.jpg", "images/fashion-2.jpg", "images/fashion-3.jpg", "images/fashion-4.jpg"], ["images/wedding-1.jpg", "images/wedding-2.jpg", "images/wedding-3.jpg", "images/wedding-4.jpg"], ["images/christening-1.jpg", "images/christening-2.jpg", "images/christening-3.jpg", "images/christening-4.jpg"], ["images/events-1.jpg", "images/events-2.jpg", "images/events-3.jpg", "images/events-4.jpg"], ["images/business-1.jpg", "images/business-2.jpg", "images/business-3.jpg", "images/business-4.jpg"], ["images/sports-1.jpg", "images/sports-2.jpg", "images/sports-3.jpg", "images/sports-4.jpg"]], "c": ["images/individual-collage.jpg", "images/family-collage.jpg", "images/fashion-collage.jpg", "images/wedding-collage.jpg", "images/christening-collage.jpg", "images/events-collage.jpg", "images/business-collage.jpg", "images/sports-collage.jpg"], "me": "images/hero.jpg", "me2": "images/about.jpg"},ig='https://instagram.com/li.romanivna_ph';
+const C=[{n:'Individual',d:'1 hour',p:'40–70',t:'Up to 1 week',c:'£100'},{n:'Family',d:'1.5–2 hours',p:'100',t:'Up to 2 weeks',c:'£150'},{n:'Fashion'},{n:'Engagement / Wedding'},{n:'Christening',d:'1–1.5 hours',p:'100',t:'Up to 2 weeks',c:'£150'},{n:'Events',d:'2 hours',p:'100–150',t:'Up to 2 weeks',c:'£150'},{n:'Business / Personal Brand',d:'2 hours',p:'100–150',t:'Up to 2 weeks',c:'£150'},{n:'Sports'}];
+me.src=D.me;p1.src=D.me2;
+C.forEach((c,i)=>{const a=document.createElement('article');a.className='card';
+const row=(l,v)=>`<div class="r"><span>${l}</span><b>${v}</b></div>`;
+a.innerHTML=`<button class="cover" aria-label="Open ${c.n} photos"><img src="${D.c[i]}" alt="${c.n}"><span class="lab">${c.n}</span></button><div class="info">${c.c?row('Duration',c.d)+row('Photos',c.p)+row('Delivery',c.t)+`<div class="r pr"><span>Price</span><b>${c.c}</b></div>`:`<p class="msg">Message me for details</p><a class="btn" href="${ig}">Message</a>`}</div>`;
+a.querySelector('.cover').onclick=()=>{mt.textContent=c.n;mg.innerHTML=D.t[i].map(s=>`<img src="${s}" alt="${c.n}">`).join('');mo.classList.add('on');mo.scrollTop=0};
+grid.appendChild(a)});
+const cl=()=>mo.classList.remove('on');mx.onclick=cl;mo.onclick=e=>{if(e.target===mo)cl()};addEventListener('keydown',e=>{if(e.key==='Escape')cl()});
+</script></body></html>
